@@ -8,9 +8,9 @@
 
 ## 🔍 About me
 
-I have a deep passion for theoretical mathematics — ranging from mathematical analysis and linear algebra to logic and formal set theory. My primary interests, however, lie in probability, statistics, machine learning, and their related fields.
-Beyond mathematics, I am deeply interested in computer science, with a particular focus on machine learning implementation, Linux, and FLOSS software.
-In my spare time, you'll find me hitting the weights, boxing, or out on the golf course.
+I have a passion for compter science and mathematics — ranging from mathematical analysis to programming. My primary interests, however, lie in statistics and machine learning.
+I’m more of a hands-on person who prefers practical applications over pure theory, but I’m always eager to learn something new.
+In my spare time, you'll find me playing chess, volleyball or watching biathlon.
 
 <!--https://github.com/Ileriayo/markdown-badges-->
 
