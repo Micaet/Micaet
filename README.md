@@ -1,8 +1,5 @@
-<p align="center">
-  <img src="https://media.tenor.com/WX8OXgN5VpMAAAAi/waving-wave-hello.gif" width="150" height="auto">
-</p>
 
-## 👋 Antoni Rakowski
+## 👋 Michał Syrkiewicz
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&color=F7F7F7&width=435&height=30&lines=Welcome+to+my+GitHub!;Machine+Learning+%7C+Statistics;Linux+%7C+FLOSS+%7C+and+more!)](https://git.io/typing-svg)
 
@@ -28,16 +25,12 @@ In my spare time, you'll find me hitting the weights, boxing, or out on the golf
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![ArchLinux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
 
 ## 🚀 Projects
 - [ChatGPT Reviews Classifier](https://github.com/Micaet/ML_Project_1) - The goal of this project is to develop a machine learning model capable of correctly classifying user ratings (1-5) given to ChatGPT based on the accompanying comment.
 - [Molecular Modelling in Drug Discovery](https://github.com/Micaet/Molecular-Modeling-in-Drug-Discovery) - The objective of this project is to identify a potent ligand inhibitor for the 5CNO protein (EGFR kinase), which is implicated in various types of cancer. This will be achieved through advanced computational molecular simulations and modeling techniques.
-- [PubMed Clustering](https://github.com/antonirakowski/PubMed-Clustering) - This project is a web-based application that integrates biomedical data retrieval and clustering analysis. The user-friendly web app takes PubMed articles as input and then clusters them along with their corresponding datasets, visualising the results as beautiful graphs.
 
 ## 📧 Contact
-Gmail: [anthonyrakowski1@gmail.com](mailto:anthonyrakowski1@gmail.com) <br>
-Proton: [antonirakowski@proton.me](mailto:antonirakowski@proton.me)
+Mail: [michal.syrkiewicz@onet.pl](mailto:michal.syrkiewicz@onet.pl) <br>
