@@ -1,7 +1,7 @@
 
 ## 👋 Michał Syrkiewicz
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&color=F7F7F7&width=435&height=30&lines=Welcome+to+my+GitHub!;Machine+Learning+%7C+Statistics;Linux+%7C+FLOSS+%7C+and+more!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&color=F7F7F7&width=435&height=30&lines=Welcome+to+my+GitHub!;Machine+Learning+%7C+Statistics;+and+more!)](https://git.io/typing-svg)
 
 ## 🎓 Education
  B.Sc. in Data Science (current) | Warsaw University of Technology | Faculty of Mathematics and Information Science | MiNI PW
